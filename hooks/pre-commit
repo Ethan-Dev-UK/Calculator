@@ -1,0 +1,14 @@
+#!/bin/sh
+
+echo "Running pre-commit checks..."
+
+./check.sh
+
+if [ $? -ne 0 ]; then
+	echo "Pre-commit checks failed. Commit cancelled."
+	exit 1
+fi
+
+echo "Pre-commit checks passed. Continuing commit."
+
+exit 0
