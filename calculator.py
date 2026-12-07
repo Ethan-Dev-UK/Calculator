@@ -18,6 +18,7 @@ def powers(a, b):
         i = i + 1
     return value
 
+
 def circleArea(r):
     if r >= 0:
         return 3.14 * r * r
@@ -53,6 +54,12 @@ def main():
             print("Result: ", divide(a,b))
         elif op == "^":
             print("Result: ", powers(a,b))
+        elif op == "ca":
+            print("Result: ", circleArea(a))
+        elif op == "cc":
+            print("Result: ", circleCircumference(a))
+        elif op == "ta":
+            print("Result: ", triangleArea(a, b))
         else:
             print("Unknown operator: ", op)
 
