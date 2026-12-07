@@ -23,7 +23,7 @@ def process_calculation(operation, a_text, b_text):
     valid_operations = ["add", "subtract", "multiply", "divide", "power"]
 
     if operation not in valid_operations:
-        return ("Error", "", "UNKNOWN_OPERATION")
+        return ("ERROR", "", "UNKNOWN_OPERATION")
 
     # Remove whitespace and validate numbers
     a_text = a_text.strip()

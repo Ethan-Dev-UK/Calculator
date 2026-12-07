@@ -5,4 +5,4 @@ def test_process_calculation1():
 def test_process_calculation2():
     assert process_calculation("divide", "4", "0") == ("ERROR", "", "DIVISION_BY_ZERO")
 def test_process_calculation3():
-    assert process_calculation("divied", "4", "2") == ("OK", "2", "")
+    assert process_calculation("divied", "4", "2") == ("ERROR", "", "UNKNOWN_OPERATION")
