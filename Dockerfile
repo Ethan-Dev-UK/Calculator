@@ -3,3 +3,4 @@ WORKDIR /app
 COPY calculator.py .
 COPY batch_runner.py .
 COPY batch_calculator.py .
+
