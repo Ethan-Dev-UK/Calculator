@@ -3,8 +3,8 @@ WORKDIR /app
 COPY calculator.py .
 COPY batch_runner.py .
 COPY batch_calculator.py .
-COPY mixed.csv .
-COPY normal.csv .
-COPY results.csv .
+ADD data/mixed.csv .
+ADD data/normal.csv .
+ADD evidence/results.csv .
 
-CMD ["python", "batch_runner.py"]
+ENTRYPOINT ["python", "batch_runner.py"]
