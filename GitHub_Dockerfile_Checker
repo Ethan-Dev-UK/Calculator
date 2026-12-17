@@ -1,0 +1,11 @@
+FROM docker.io/library/python:3.11-slim
+WORKDIR /app
+COPY calculator.py .
+COPY batch_runner.py .
+COPY batch_calculator.py .
+ADD data/smoke.csv .
+ADD data/normal.csv .
+ADD data/smoke-expected.csv .
+ADD data/smoke-results.csv .
+
+ENTRYPOINT ["python", "batch_runner.py"]
